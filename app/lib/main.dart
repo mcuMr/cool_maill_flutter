@@ -18,7 +18,7 @@ class App extends StatelessWidget {
           ),
         ),
         child: SafeArea(
-          bottom: false,
+          // bottom: false,
             // padding: const EdgeInsets.symmetric(horizontal: 16),
           child: MaterialApp.router(routerConfig: appRouter),
         ),
