@@ -10,6 +10,18 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(routerConfig: appRouter);
+    return Container(
+        width: double.infinity,
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            colors: [Colors.white, Colors.white],
+          ),
+        ),
+        child: SafeArea(
+          bottom: false,
+            // padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: MaterialApp.router(routerConfig: appRouter),
+        ),
+      );
   }
 }
